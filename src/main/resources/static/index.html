@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Bug Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Smart Bug Tracker</h1>
+
+<h2>Ajouter / Modifier un bug</h2>
+<form id="bug-form">
+    <input type="number" id="id" placeholder="ID" required>
+    <input type="text" id="title" placeholder="Titre" required>
+    <input type="text" id="description" placeholder="Description" required>
+    <select id="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+    </select>
+    <input type="text" id="status" placeholder="Status" value="Open" required>
+    <input type="text" id="assignedTo" placeholder="Assigné à" required>
+    <input type="date" id="createdAt" required>
+    <button type="submit">Ajouter / Modifier</button>
+</form>
+
+<h2>Liste des bugs</h2>
+<table border="1" id="bug-table">
+    <thead>
+    <tr>
+        <th>ID</th><th>Titre</th><th>Status</th><th>Assigné à</th><th>Actions</th>
+    </tr>
+    </thead>
+    <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
+

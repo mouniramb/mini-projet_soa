@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bug>
+    <id>1</id>
+    <title>Erreur Login</title>
+    <description>L'utilisateur ne peut pas se connecter</description>
+    <priority>High</priority>
+    <status>Open</status>
+    <assignedTo>Maryem</assignedTo>
+    <createdAt>2025-12-05</createdAt>
+</Bug>

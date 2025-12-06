@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<User>
+    <id>1</id>
+    <name>John Doe</name>
+    <role>Admin</role>
+    <email>john@example.com</email>
+</User>
