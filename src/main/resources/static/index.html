@@ -2,39 +2,83 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Smart Bug Tracker</title>
+    <title>🐞 Smart Bug Tracker</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Smart Bug Tracker</h1>
+<header>🐞 Smart Bug Tracker</header>
 
-<h2>Ajouter / Modifier un bug</h2>
-<form id="bug-form">
-    <input type="number" id="id" placeholder="ID" required>
-    <input type="text" id="title" placeholder="Titre" required>
-    <input type="text" id="description" placeholder="Description" required>
-    <select id="priority">
-        <option value="Low">Low</option>
-        <option value="Medium">Medium</option>
-        <option value="High">High</option>
-    </select>
-    <input type="text" id="status" placeholder="Status" value="Open" required>
-    <input type="text" id="assignedTo" placeholder="Assigné à" required>
-    <input type="date" id="createdAt" required>
-    <button type="submit">Ajouter / Modifier</button>
-</form>
+<div class="container">
 
-<h2>Liste des bugs</h2>
-<table border="1" id="bug-table">
-    <thead>
-    <tr>
-        <th>ID</th><th>Titre</th><th>Status</th><th>Assigné à</th><th>Actions</th>
-    </tr>
-    </thead>
-    <tbody></tbody>
-</table>
+    <!-- Formulaire Ajouter / Modifier -->
+    <div class="form-card">
+        <h2>Ajouter / Modifier un Bug</h2>
+        <form id="bug-form">
+            <label>ID (pour modification)</label>
+            <input type="number" id="id" placeholder="ID">
 
+            <label>Titre</label>
+            <input type="text" id="title" placeholder="Titre" required>
+
+            <label>Description</label>
+            <textarea id="description" placeholder="Description" required></textarea>
+
+            <div class="row">
+                <div>
+                    <label>Priorité</label>
+                    <select id="priority">
+                        <option value="Low">Faible</option>
+                        <option value="Medium">Moyenne</option>
+                        <option value="High">Haute</option>
+                    </select>
+                </div>
+                <div>
+                    <label>Status</label>
+                    <select id="status">
+                        <option value="Open">Ouvert</option>
+                        <option value="In Progress">En cours</option>
+                        <option value="Closed">Fermé</option>
+                    </select>
+                </div>
+            </div>
+
+            <label>Assigné à</label>
+            <input type="text" id="assignedTo" placeholder="Assigné à" required>
+
+            <label>Date (jj/mm/aaaa)</label>
+            <input type="date" id="createdAt" required>
+
+            <button type="submit">💾 Enregistrer</button>
+        </form>
+    </div>
+
+    <!-- Tableau des bugs -->
+    <div class="table-card">
+        <h2>Liste des Bugs</h2>
+        <table id="bug-table">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Titre</th>
+                <th>Status</th>
+                <th>Assigné à</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody>
+            <!-- Les bugs seront ajoutés ici dynamiquement -->
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<!-- JS -->
 <script src="script.js"></script>
 </body>
 </html>
+
+
+
+
 

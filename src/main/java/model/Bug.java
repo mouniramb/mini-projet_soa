@@ -1,6 +1,15 @@
 package model;
+
+import jakarta.persistence.*;
+
+@Entity
+@Table(name = "bugs")
 public class Bug {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // Auto-incrément
     private int id;
+
     private String title;
     private String description;
     private String priority;
@@ -10,8 +19,7 @@ public class Bug {
 
     public Bug() {}
 
-    public Bug(int id, String title, String description, String priority, String status, String assignedTo, String createdAt) {
-        this.id = id;
+    public Bug(String title, String description, String priority, String status, String assignedTo, String createdAt) {
         this.title = title;
         this.description = description;
         this.priority = priority;
